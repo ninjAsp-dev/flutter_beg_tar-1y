@@ -13,12 +13,7 @@ class Homepage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text("DEMO APP"),
-        centerTitle: true,
-        backgroundColor: Colors.blue,
-        foregroundColor: Colors.white, // Makes the title/icons white
-      ),
+      appBar: AppBar(title: Text("DEMO APP")),
       body: Center(
         child: Container(
           child: Text(
